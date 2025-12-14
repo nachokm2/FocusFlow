@@ -1,0 +1,7 @@
+{
+  "name": "FocusFlow - Productividad Gamificada",
+  "description": "Una aplicación de productividad completa que combina gestión de tareas, seguimiento de hábitos y gamificación con integración avanzada de IA para coaching y automatización.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
